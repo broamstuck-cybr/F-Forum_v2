@@ -1,12 +1,13 @@
 <p align="center">
-  <img src="docs/assets/banner.svg" alt="F-Forum_v2 evolutionary bridge banner" width="100%" />
+  <img width="100%" src=".github/atelier/cover.svg" alt="F-Forum · Archive bridge   /   II" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-archive_bridge-e3b341?style=flat-square&labelColor=090d16" alt="Status" />
-  <img src="https://img.shields.io/badge/v1-f--forum-1793d1?style=flat-square&labelColor=090d16" alt="v1 repo" />
-  <img src="https://img.shields.io/badge/v3-f__forumv3_(live)-39d353?style=flat-square&labelColor=090d16" alt="v3 repo" />
+  <a href="#evolutionary-bridge"><img src=".github/atelier/action-1.svg" width="122" alt="Origins" /></a>&nbsp;
+  <a href="#scope-and-limits"><img src=".github/atelier/action-2.svg" width="122" alt="Scope" /></a>
 </p>
+
+<sub>Archive bridge · f-forum → f_forumv3 · <a href="docs/assets/banner.svg">Original banner</a></sub>
 
 Archival transition repository marking the handoff between the original [f-forum](https://github.com/broamstuck-cybr/f-forum) codebase and the active third-generation platform [f_forumv3](https://github.com/broamstuck-cybr/f_forumv3) (deployed at [https://fforum3.vercel.app](https://fforum3.vercel.app)).
 
