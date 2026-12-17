@@ -2,18 +2,31 @@
   <img width="100%" src=".github/atelier/cover.svg" alt="F-Forum · Archive bridge   /   II" />
 </p>
 
+# F-Forum · The Archive Bridge
+
+**A short archival handoff from the original F-Forum to the third-generation codebase.**
+
+`Volume II · Archive, no application to run`
+
+Start with the handoff map, then follow the lineage to the repository you need.
+
+**START HERE**　[Lineage](#evolutionary-bridge) · [Archive inventory](#file-structure) · [Run the current version](#prerequisites-and-usage) · [Project limits](#scope-and-limits)
+
 <p align="center">
   <a href="#evolutionary-bridge"><img src=".github/atelier/action-1.svg" width="122" alt="Origins" /></a>&nbsp;
   <a href="#scope-and-limits"><img src=".github/atelier/action-2.svg" width="122" alt="Scope" /></a>
 </p>
 
-<sub>Archive bridge · f-forum → f_forumv3 · <a href="docs/assets/banner.svg">Original banner</a></sub>
+<sub><a href="docs/assets/banner.svg">Original archive artwork</a></sub>
 
 Archival transition repository marking the handoff between the original [f-forum](https://github.com/broamstuck-cybr/f-forum) codebase and the active third-generation platform [f_forumv3](https://github.com/broamstuck-cybr/f_forumv3) (deployed at [https://fforum3.vercel.app](https://fforum3.vercel.app)).
 
 ---
 
 ## Table of Contents
+
+<details>
+<summary>Open the full section index</summary>
 
 - [Overview](#overview)
 - [Evolutionary Bridge](#evolutionary-bridge)
@@ -22,7 +35,7 @@ Archival transition repository marking the handoff between the original [f-forum
 - [Scope and Limits](#scope-and-limits)
 - [License](#license)
 
----
+</details>
 
 ## Overview
 
@@ -30,11 +43,16 @@ Archival transition repository marking the handoff between the original [f-forum
 
 ---
 
+<img src=".github/atelier/chapter-1.svg" width="100%" alt="" />
+
 ## Evolutionary Bridge
 
 <p align="center">
   <img src="docs/assets/architecture.svg" alt="F-Forum generational lineage diagram" width="100%" />
 </p>
+
+<details>
+<summary>Open the Mermaid lineage diagram</summary>
 
 ```mermaid
 flowchart LR
@@ -42,6 +60,8 @@ flowchart LR
     V2 --> V3[f_forumv3: Active Repository]
     V3 --> Live[https://fforum3.vercel.app]
 ```
+
+</details>
 
 | Generation | Repository | Role |
 | --- | --- | --- |
@@ -74,6 +94,8 @@ You can also open the live deployment directly at [https://fforum3.vercel.app](h
 
 ---
 
+<img src=".github/atelier/chapter-2.svg" width="100%" alt="" />
+
 ## Scope and Limits
 
 - This repository is kept solely as a permanent archival redirect between `v1` and `v3`.
@@ -84,3 +106,7 @@ You can also open the live deployment directly at [https://fforum3.vercel.app](h
 ## License
 
 No standalone `LICENSE` file is present in this placeholder repository; see [f_forumv3](https://github.com/broamstuck-cybr/f_forumv3) for current licensing terms.
+
+---
+
+**Reference points**　[Run the current version](#prerequisites-and-usage) · [Project limits](#scope-and-limits) · [Back to top](#f-forum--the-archive-bridge)
