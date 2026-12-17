@@ -4,17 +4,20 @@
 
 # F-Forum · The Archive Bridge
 
-**A short archival handoff from the original F-Forum to the third-generation codebase.**
+A short archival handoff from the original F-Forum to the third-generation codebase.
 
 `Volume II · Archive, no application to run`
 
-Start with the handoff map, then follow the lineage to the repository you need.
+**Explore**
 
-**START HERE**　[Lineage](#evolutionary-bridge) · [Archive inventory](#file-structure) · [Run the current version](#prerequisites-and-usage) · [Project limits](#scope-and-limits)
+<p>
+  <a href="#evolutionary-bridge"><img src=".github/atelier/waypoint-1.svg" width="134" alt="Lineage" /></a>&nbsp;
+  <a href="#file-structure"><img src=".github/atelier/waypoint-2.svg" width="134" alt="Archive inventory" /></a>
+</p>
 
-<p align="center">
-  <a href="#evolutionary-bridge"><img src=".github/atelier/action-1.svg" width="122" alt="Origins" /></a>&nbsp;
-  <a href="#scope-and-limits"><img src=".github/atelier/action-2.svg" width="122" alt="Scope" /></a>
+<p>
+  <a href="#prerequisites-and-usage"><img src=".github/atelier/waypoint-3.svg" width="134" alt="Run the current version" /></a>&nbsp;
+  <a href="#scope-and-limits"><img src=".github/atelier/waypoint-4.svg" width="134" alt="Project limits" /></a>
 </p>
 
 <sub><a href="docs/assets/banner.svg">Original archive artwork</a></sub>
@@ -109,4 +112,4 @@ No standalone `LICENSE` file is present in this placeholder repository; see [f_f
 
 ---
 
-**Reference points**　[Run the current version](#prerequisites-and-usage) · [Project limits](#scope-and-limits) · [Back to top](#f-forum--the-archive-bridge)
+<p><a href="#f-forum--the-archive-bridge"><img src=".github/atelier/marginalia.svg" width="134" alt="Back to top" /></a></p>
